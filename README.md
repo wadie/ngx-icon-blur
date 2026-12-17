@@ -1,4 +1,4 @@
-# ngx-icon-blur [![npm version](http://img.shields.io/npm/v/ngx-icon-blur.svg)](https://npmjs.org/package/ngx-icon-blur) [![StackBlitz](https://img.shields.io/badge/stackblitz-online-orange.svg)](https://stackblitz.com/edit/ngx-icon-blur)
+# ngx-icon-blur [![npm version](http://img.shields.io/npm/v/ngx-icon-blur.svg)](https://npmjs.org/package/ngx-icon-blur) [![StackBlitz](https://img.shields.io/badge/stackblitz-online-orange.svg)](https://stackblitz.com/github/wadie/ngx-icon-blur/tree/main/demo?file=src/main.ts)
 
 > An Angular component that can be used to create frosted glass effect of icons.
 
@@ -62,7 +62,7 @@ Once the library is imported, you can use its component in your Angular applicat
 ></ngx-icon-blur>
 ```
 
-[StackBlitz Demo](https://stackblitz.com/edit/ngx-icon-blur)
+[StackBlitz Demo](https://stackblitz.com/github/wadie/ngx-icon-blur/tree/main/demo?file=src/main.ts)
 
 ## Related
 inspired by [react-icon-blur](https://github.com/JP1016/react-icon-blur)

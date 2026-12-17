@@ -1,0 +1,37 @@
+import { Component } from '@angular/core';
+import { bootstrapApplication } from '@angular/platform-browser';
+import { NgxIconBlurComponent } from 'ngx-icon-blur';
+
+@Component({
+  selector: 'app-root',
+  imports: [NgxIconBlurComponent],
+  template: `
+    <h1>ngx-icon-blur demo</h1>
+    <p>A frosted-glass background, generated from the icon itself.</p>
+
+    <div class="icons">
+      @for (type of types; track type) {
+        <figure>
+          <ngx-icon-blur
+            [source]="icon"
+            [name]="'Angular logo'"
+            [type]="type"
+            [size]="120"
+            [padding]="12"
+          ></ngx-icon-blur>
+          <figcaption>{{ type }}</figcaption>
+        </figure>
+      }
+    </div>
+  `,
+  styles: [`
+    .icons { display: flex; gap: 2rem; flex-wrap: wrap; }
+    figure { margin: 0; text-align: center; font-family: sans-serif; }
+  `],
+})
+export class App {
+  icon = 'https://angular.dev/assets/images/press-kit/angular_icon_gradient.gif';
+  types = ['ROUNDED', 'SQUARE', 'CIRCLE'];
+}
+
+bootstrapApplication(App);

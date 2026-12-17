@@ -14,7 +14,7 @@ import { NgxIconBlurComponent } from 'ngx-icon-blur';
         <figure>
           <ngx-icon-blur
             [source]="icon"
-            [name]="'Angular logo'"
+            [name]="'Demo icon'"
             [type]="type"
             [size]="120"
             [padding]="12"
@@ -30,7 +30,8 @@ import { NgxIconBlurComponent } from 'ngx-icon-blur';
   `],
 })
 export class App {
-  icon = 'https://angular.dev/assets/images/press-kit/angular_icon_gradient.gif';
+  // Served from demo/public: StackBlitz previews block cross-origin images without CORP headers.
+  icon = 'icon.svg';
   types = ['ROUNDED', 'SQUARE', 'CIRCLE'];
 }
 

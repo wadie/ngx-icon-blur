@@ -1,6 +1,6 @@
 {
   "name": "ngx-icon-blur",
-  "version": "22.0.2",
+  "version": "22.0.3",
   "scripts": {
     "build": "ng build ngx-icon-blur",
     "build:release": "ng build ngx-icon-blur --configuration production",
